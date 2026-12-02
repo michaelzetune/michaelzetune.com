@@ -21,7 +21,11 @@ h1 img { width: 203%; height: auto; position: absolute; top: 50%; left: 50%; tra
 .role { margin: 0; font-size: clamp(1.6rem, 3.5vw, 2.35rem); line-height: 1.2; letter-spacing: -.035em; }
 .bio, article > p:not(.context) { line-height: 1.65; color: #50514e; }
 .bio { max-width: 36rem; margin: 1rem auto 0; font-size: 1.08rem; text-wrap: pretty; }
-.work { border-top: 1px solid #262723; padding: 1rem 0 2.7rem; }
+.work, #resume { border-top: 1px solid #262723; padding: 1rem 0 2.7rem; }
+.resume-header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .75rem; margin-bottom: 1rem; }
+.resume-header h2 { margin: 0; }
+.resume-header a { font-size: .94rem; }
+#resume iframe { display: block; width: 100%; height: clamp(24rem, 78vh, 65rem); border: 1px solid var(--rule); }
 h2 { font-size: 1rem; font-weight: 600; margin: 0 0 2rem; }
 .entries { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); }
 article { display: flex; flex-direction: column; align-items: flex-start; }
