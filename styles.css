@@ -29,7 +29,7 @@ h1 img { width: 203%; height: auto; position: absolute; top: 50%; left: 50%; tra
 .resume-viewer {
   display: block;
   width: 100%;
-  height: clamp(20rem, 50svh, 30rem);
+  height: clamp(10rem, 25svh, 15rem);
   border: 1px solid var(--rule);
 }
 h2 { font-size: 1rem; font-weight: 600; margin: 0 0 2rem; }
@@ -57,10 +57,18 @@ footer { padding: 1.4rem 0 2rem; border-top: 1px solid var(--rule); }
 }
 .profile-links a:hover { background: var(--accent); }
 @media (max-width: 40rem) {
-  .intro { grid-template-columns: 1fr; text-align: center; gap: 1.5rem; padding: 2rem 0 2.5rem; }
-  .portrait { grid-row: 1; width: 9rem; margin-inline: auto; }
-  h1 { margin-inline: auto; }
-  .profile-links { justify-content: center; }
+  .intro {
+    grid-template-columns: minmax(0, 1fr) clamp(5rem, 24vw, 9rem);
+    grid-template-areas: "name photo" "role photo" "bio bio" "profiles profiles";
+    gap: .75rem 1rem;
+    padding: 2rem 0 2.5rem;
+  }
+  .intro-copy { display: contents; }
+  .portrait { grid-area: photo; }
+  h1 { grid-area: name; align-self: end; margin: 0; }
+  .role { grid-area: role; align-self: start; }
+  .bio { grid-area: bio; max-width: none; margin: .5rem 0 0; }
+  .profile-links { grid-area: profiles; margin-top: .5rem; }
   .entries { grid-template-columns: 1fr; }
   article + article { border-top: 1px solid var(--rule); padding-top: 1.75rem; }
   .work { padding-bottom: 2rem; }
