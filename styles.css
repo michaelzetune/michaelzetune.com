@@ -100,6 +100,7 @@ article + article { border-left: 1px solid var(--rule); }
 h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: -.04em; line-height: 1.15; margin: .7rem 0 0; }
 article > p:not(.context) { margin: .9rem 0 1.5rem; }
 article > a, .work-links { margin-top: auto; }
+article > a { max-width: 100%; white-space: normal; text-align: center; }
 .resume-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
 .resume-viewer { display: block; width: 100%; height: clamp(20rem, 50svh, 30rem); border: 1px solid var(--rule); border-radius: .75rem; }
 
