@@ -85,7 +85,6 @@ h1 img { width: 203%; height: auto; position: absolute; top: 50%; left: 50%; tra
 }
 
 .work, #resume { padding: clamp(2.25rem, 5vw, 4rem) 0; }
-#resume { border-top: 1px solid var(--rule); }
 h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 620; line-height: 1.14; letter-spacing: -.045em; margin: 0; }
 .entries {
   display: grid;
